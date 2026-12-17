@@ -1,6 +1,5 @@
 # Day 1 — Orientation, account setup and generative AI
 
-**Anshul Singh** · Mentor GenAI Upskill Program · Week 1 · 4.5 hours
 
 ## 1. What is generative AI?
 
@@ -89,9 +88,3 @@ Run both versions against the following cases. The expected results follow the r
 | `[]` | 7 | -1 |
 
 If the first version returns index 2 for the first test, it found a valid match. Only the revised prompt specifies the **first** occurrence. Check whether the revised solution keeps searching to the left after finding a match.
-
-## 4. Daily tracker
-
-- [ ] Record the date, actual hours spent and status.
-- [ ] Write one sentence about what you learned.
-- [ ] Add a proof link to your notes, screenshots or test results.
