@@ -66,3 +66,9 @@ Replace each bracketed placeholder with sanitized input. Copy one prompt at a ti
 - **Prompt 15:** Use [Day 4’s JSON exercise](../Day4/Day_4_GenAI.md). Compare a response that uses null for missing recovery with one that invents a timestamp. Check the JSON with a parser before accepting the score.
 
 **Takeaway:** Save the expected result alongside each reusable prompt. It gives you a quick way to catch regressions when you revise the wording.
+
+## Suggested resources
+
+- [Prompting Best Practices – Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- [Metaprompt: Creating Reusable Prompt Templates – Claude Cookbook](https://platform.claude.com/cookbook/misc-metaprompt)
+- [How Do I Create a Good Prompt for an AI Model? – OpenAI](https://help.openai.com/en/articles/4936848-how-do-i-create-a-good-prompt-for-an-ai-model)

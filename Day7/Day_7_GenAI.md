@@ -78,3 +78,9 @@ Give the assistant this follow-up prompt:
 **Check:** The original returns 2, the correct first index. Changing the second element from 2 to 6 produces `[1, 6, 6, 6, 9]`. The expected index becomes 1 while the actual return stays 2.
 
 **Takeaway:** Start with an observable skill, use it to design the activity and rubric, and verify each AI-generated quiz answer against the actual code.
+
+## Suggested resources
+
+- [Integrating AI into Your Classroom and Assignments – University of Nevada, Reno](https://www.unr.edu/ai/teaching-with-ai/curriculum)
+- [AI Fluency: Designing Assessments and Summarizing Student Work – NC State University](https://teaching-resources.delta.ncsu.edu/ai-designing-assessments/)
+- [Practical AI Guidance for Educators – George Brown Polytechnic](https://www.georgebrown.ca/teaching-and-learning-exchange/educational-technology/teaching-with-ai/generative-ai/practical-ai-guidance)

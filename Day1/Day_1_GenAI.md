@@ -88,3 +88,8 @@ Run both versions against the following cases. The expected results follow the r
 | `[]` | 7 | -1 |
 
 If the first version returns index 2 for the first test, it found a valid match. Only the revised prompt specifies the **first** occurrence. Check whether the revised solution keeps searching to the left after finding a match.
+
+## Suggested resources
+
+- [What is ChatGPT: FAQ – OpenAI](https://help.openai.com/en/articles/12677804-what-is-chatgpt-faq)
+- [Generative AI Beginner's Guide – Google Cloud](https://docs.cloud.google.com/gemini/platform/models/beginners-guide)

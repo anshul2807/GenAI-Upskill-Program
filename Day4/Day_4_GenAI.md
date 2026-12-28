@@ -61,3 +61,8 @@ Change one thing at a time in the original log. Predict the result before runnin
 Check that the output parses as JSON, contains exactly the two requested keys and matches both expected values. If the model returns 08:59 in the first test, add an example showing that earlier successes do not count. Rerun all three tests to see whether the change helped.
 
 **Takeaway:** Training shapes the model’s behavior. A clear prompt defines success for a particular task, and edge cases reveal whether the answer meets that definition.
+
+## Suggested resources
+
+- [Introduction to Large Language Models and Training – Google Developers](https://developers.google.com/machine-learning/crash-course/llm/index)
+- [Prompt Engineering Best Practices for ChatGPT – OpenAI](https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt)

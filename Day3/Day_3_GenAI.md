@@ -38,3 +38,8 @@ The log establishes event order. It gives neither the cause nor the rollback out
 > “A health check returned HTTP 503 at 09:03. A rollback began at 09:05, and recovery has yet to be confirmed.”
 
 **Takeaway:** Use the four Ds to decide what to delegate, describe the task, evaluate the evidence and take responsibility for what gets shared.
+
+## Suggested resources
+
+- [Ethical AI for Teaching and Learning – Cornell University](https://teaching.cornell.edu/generative-artificial-intelligence/ethical-ai-teaching-and-learning)
+- [How Do Transformers Work? – Hugging Face](https://huggingface.co/docs/course/chapter1/4)

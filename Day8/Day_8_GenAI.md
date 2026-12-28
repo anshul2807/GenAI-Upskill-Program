@@ -62,3 +62,9 @@ Use NotebookLM’s quiz feature or ask in chat for three questions with a separa
 **Extension:** Generate an Audio Overview from both sources. Listen for how it describes the flawed function. Write down one claim, locate the original passage and correct any lost qualification before adding it to your study sheet.
 
 **Takeaway:** Build study material from selected sources, check claims against the cited passages and test understanding with a fresh example.
+
+## Suggested resources
+
+- [8 Expert Tips for Getting Started with NotebookLM – Google](https://blog.google/innovation-and-ai/products/notebooklm-beginner-tips/)
+- [Get Started with NotebookLM – University of Alberta](https://www.ualberta.ca/en/information-services-and-technology/news/2025/get-started-with-notebooklm.html)
+- [AI in Assignment Design – Cornell University](https://teaching.cornell.edu/generative-artificial-intelligence/ai-assignment-design)

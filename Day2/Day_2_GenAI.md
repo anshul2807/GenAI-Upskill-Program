@@ -37,3 +37,8 @@ A rollback starting does not establish that service recovered. Look for a succes
 Start by deciding what to delegate. Here the model can extract events, while the engineer checks the evidence and decides what to communicate. Describe the desired output and the rule for missing information before asking for a draft.
 
 **Takeaway:** A fluent answer can contain unsupported claims. Give the model evidence and test whether it leaves gaps visible.
+
+## Suggested resources
+
+- [What is Generative AI? – IBM](https://www.ibm.com/think/topics/generative-ai)
+- [Introduction to Large Language Models – Google Developers](https://developers.google.com/machine-learning/crash-course/llm/index)

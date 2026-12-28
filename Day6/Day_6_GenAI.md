@@ -52,3 +52,8 @@ A response such as “Go left because there might be another 5” addresses the 
 3. **Check transfer.** Create a case with no match. Specify the return convention first. For example, if the rule is to return -1, searching for 6 in [1, 3, 5, 7] should return -1. Ask the learner why no candidate was saved.
 
 **Takeaway:** Use AI to prepare examples and ask targeted questions. Check learning with a fresh problem that students explain independently.
+
+## Suggested resources
+
+- [Teaching with AI – OpenAI](https://openai.com/index/teaching-with-ai/)
+- [AI in Teaching and Learning – Cornell University](https://teaching.cornell.edu/generative-artificial-intelligence)
